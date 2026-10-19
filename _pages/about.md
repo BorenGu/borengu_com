@@ -37,4 +37,5 @@ My research focuses on **quantum error correction** and **fault-tolerant quantum
 ## Journal review
 
 [*npj Quantum Information*](https://www.nature.com/npjqi/)
+
 [*Journal of Mathematical Physics*](https://pubs.aip.org/aip/jmp)
