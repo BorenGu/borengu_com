@@ -108,3 +108,16 @@ body,
 .page__content p {
   line-height: 1.65;
 }
+
+/* Give the main content more room on desktop screens. */
+@include breakpoint($large) {
+  #main,
+  .masthead__inner-wrap,
+  .page__footer footer {
+    max-width: 1440px;
+  }
+
+  .page {
+    padding-right: 0;
+  }
+}
